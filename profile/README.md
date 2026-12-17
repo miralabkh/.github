@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo/mira-lab-mark-reversed.svg">
-    <img src="logo/mira-lab-mark.svg" alt="Mira Lab logo" width="120">
+    <source media="(prefers-color-scheme: dark)" srcset="logo/mira-lab-tile-ink.svg">
+    <img src="logo/mira-lab-tile-white.svg" alt="Mira Lab logo" width="120">
   </picture>
   <h1>Mira Lab</h1>
   <p><strong>Khmer studio building tools for public use.</strong></p>
